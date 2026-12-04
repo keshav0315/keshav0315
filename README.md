@@ -1,5 +1,5 @@
 # 💫 About Me:
- My name is Keshav Kumar. I am a student interested in programming and data analytics. I am currently learning C++, Python, Excel, and MySQL. I enjoy learning new things and working on practical projects. My goal is to build strong technical skills and become a successful data analyst. Thank you.<br>
+I am currently learning Python Full Stack Development and enjoy turning ideas into useful, user-friendly web applications. I am building my skills in Python, SQL, HTML, CSS and JavaScript, and I am practicing with tools like Django, Flask, React, postgresql and Git.<br>
 
 
 ## 🌐 Socials:
